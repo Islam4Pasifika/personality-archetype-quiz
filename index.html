@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personality Quiz - Discover Your Archetype</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Welcome Screen -->
+      <div id="welcome-screen" class="screen active">
+        <div class="welcome-content">
+          <h1>🧩 Personality Archetype Quiz</h1>
+          <p class="subtitle">
+            Discover which of the 6 personality types you are!
+          </p>
+          <p class="description">
+            Answer 50 questions to reveal your core personality archetype. No
+            data is stored - your answers stay on your device.
+          </p>
+
+          <div class="personalities-breakdown">
+            <h2 class="breakdown-title">The 6 Personality Types</h2>
+            <div class="personalities-grid">
+              <div class="personality-card">
+                <div class="personality-icon">🧠</div>
+                <h3 class="personality-name">The Thinker</h3>
+                <p class="personality-desc">
+                  Analytical, calm, detached, logical
+                </p>
+              </div>
+              <div class="personality-card">
+                <div class="personality-icon">❤️</div>
+                <h3 class="personality-name">The Empath</h3>
+                <p class="personality-desc">
+                  Emotional, loyal, intuitive, people-centered
+                </p>
+              </div>
+              <div class="personality-card">
+                <div class="personality-icon">🔥</div>
+                <h3 class="personality-name">The Rebel</h3>
+                <p class="personality-desc">
+                  Bold, risk-taker, speaks truth even when inconvenient
+                </p>
+              </div>
+              <div class="personality-card">
+                <div class="personality-icon">🎭</div>
+                <h3 class="personality-name">The Diplomat</h3>
+                <p class="personality-desc">
+                  Smooth talker, adaptable, avoids conflict
+                </p>
+              </div>
+              <div class="personality-card">
+                <div class="personality-icon">⚖️</div>
+                <h3 class="personality-name">The Guardian</h3>
+                <p class="personality-desc">
+                  Loyal, structured, morally grounded, responsible
+                </p>
+              </div>
+              <div class="personality-card">
+                <div class="personality-icon">😂</div>
+                <h3 class="personality-name">The Chaotic Neutral</h3>
+                <p class="personality-desc">
+                  Unpredictable, witty, slightly morally flexible
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <button id="start-btn" class="btn btn-primary">Start Quiz</button>
+        </div>
+      </div>
+
+      <!-- Quiz Screen -->
+      <div id="quiz-screen" class="screen">
+        <div class="progress-container">
+          <div class="progress-bar">
+            <div id="progress-fill" class="progress-fill"></div>
+          </div>
+          <div class="progress-text">
+            <span id="question-number">1</span> /
+            <span id="total-questions">50</span>
+          </div>
+        </div>
+
+        <div class="question-container">
+          <h2 id="question-text" class="question-text"></h2>
+          <div id="answers-container" class="answers-container">
+            <!-- Answers will be dynamically inserted here -->
+          </div>
+        </div>
+
+        <div class="navigation-buttons">
+          <button id="prev-btn" class="btn btn-secondary" disabled>
+            Previous
+          </button>
+          <button id="next-btn" class="btn btn-primary">Next</button>
+          <button id="submit-btn" class="btn btn-submit" style="display: none">
+            Submit Quiz
+          </button>
+        </div>
+      </div>
+
+      <!-- Results Screen -->
+      <div id="results-screen" class="screen">
+        <div class="results-content">
+          <div id="result-icon" class="result-icon"></div>
+          <h1 id="result-title" class="result-title"></h1>
+          <p id="result-subtitle" class="result-subtitle"></p>
+
+          <div class="scores-breakdown">
+            <h3>Your Scores:</h3>
+            <div id="scores-list" class="scores-list"></div>
+          </div>
+
+          <div class="result-details">
+            <div class="detail-section">
+              <h3>Core Traits</h3>
+              <p id="core-traits"></p>
+            </div>
+            <div class="detail-section">
+              <h3>Strengths</h3>
+              <ul id="strengths"></ul>
+            </div>
+            <div class="detail-section">
+              <h3>Weaknesses</h3>
+              <ul id="weaknesses"></ul>
+            </div>
+            <div class="detail-section">
+              <h3>Funny Truth</h3>
+              <p id="funny-truth"></p>
+            </div>
+          </div>
+
+          <button id="retake-btn" class="btn btn-primary">Retake Quiz</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
